@@ -54,7 +54,7 @@
 - **Why:** The organizer is both buyer and user, can set up an outing without help, and has to invite members to use the product. Order values are unlikely to justify a sales team. Repeated use makes each outing easier to run and keeps bringing members into contact with Roamly. The weakest fit is time to value: setup takes minutes, but members have up to 14 days to pay, and they need the Roamly app to do it at launch. Community networks are the main channel for reaching organizers, not a second motion.
 
 ## 3. Primary goal
-**Acquire:** win new repeat organizers. A new organizer counts as won when they book a second group outing, not when they book the first.
+**Acquire:** win new repeat organizers. A new organizer counts as won when they book a second group outing, not when they book the first. We'll test this in three pilot cities. The target is 40% booking again within 120 days. If fewer than 20% do, we rethink the segment before expanding. *(Both numbers are starting assumptions.)*
 
 ## 4. The assumption I'm pushing back on
 We assumed the best first customer was the one with the most visible group-booking problem: friends on milestone trips. But they organize too rarely to build a habit, which leaves the growth loop to chance. Roamly Groups should start with people who organize often, because repeated use builds familiarity, and familiarity drives product-led growth.
